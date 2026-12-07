@@ -34,7 +34,7 @@ cannot inject markup into your page.
 - **Not an evidence log.** This static snippet only *shows* the disclosure. If you
   need to be able to *prove later* that the disclosure was live on your site from
   a given date, that requires a hosted, timestamped record — see the hosted
-  version at the project site (SHA-256 hash-chained log, no visitor data stored).
+  version at https://art50-badge.art50badge.workers.dev (SHA-256 hash-chained log, no visitor data stored).
 - **Not a substitute for Art. 50(2) marking.** Providers of generative AI systems
   must mark outputs in a machine-readable format; a visible badge does not
   replace that.
